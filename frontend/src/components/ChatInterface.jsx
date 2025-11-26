@@ -37,6 +37,7 @@ export default function ChatInterface({
     }
   };
 
+  console.log("test change");
   if (!conversation) {
     return (
       <div className="chat-interface">
